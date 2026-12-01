@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:56:24.855Z",
+  "generatedAt": "2026-12-01T10:09:56.079Z",
   "categories": [
     {
       "id": "soccer-m",
@@ -100,7 +100,7 @@
       "entity": "country",
       "source": "World Rugbyランキング",
       "sourceUrl": "https://www.worldrugby.org/rankings/mru",
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-11-30",
       "count": 114
     },
     {
@@ -110,7 +110,7 @@
       "entity": "country",
       "source": "World Rugbyランキング",
       "sourceUrl": "https://www.worldrugby.org/rankings/wru",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-30",
       "count": 72
     },
     {
@@ -120,7 +120,7 @@
       "entity": "country",
       "source": "FIH世界ランキング",
       "sourceUrl": "https://www.fih.hockey/outdoor-hockey-rankings",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-01",
       "count": 104
     },
     {
