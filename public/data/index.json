@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:09:56.079Z",
+  "generatedAt": "2026-12-02T17:00:19.302Z",
   "categories": [
     {
       "id": "soccer-m",
@@ -120,7 +120,7 @@
       "entity": "country",
       "source": "FIH世界ランキング",
       "sourceUrl": "https://www.fih.hockey/outdoor-hockey-rankings",
-      "updatedAt": "2026-12-01",
+      "updatedAt": "2026-12-02",
       "count": 104
     },
     {
