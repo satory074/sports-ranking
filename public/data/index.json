@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:00:19.302Z",
+  "generatedAt": "2026-12-03T21:09:47.956Z",
   "categories": [
     {
       "id": "soccer-m",
@@ -80,8 +80,8 @@
       "entity": "country",
       "source": "FIBA世界ランキング",
       "sourceUrl": "https://www.fiba.basketball/en/ranking/men",
-      "updatedAt": "2026-09-01",
-      "count": 159
+      "updatedAt": "2026-12-01",
+      "count": 157
     },
     {
       "id": "basketball-w",
@@ -120,7 +120,7 @@
       "entity": "country",
       "source": "FIH世界ランキング",
       "sourceUrl": "https://www.fih.hockey/outdoor-hockey-rankings",
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-04",
       "count": 104
     },
     {
