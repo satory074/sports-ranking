@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:48:19.560Z",
+  "generatedAt": "2026-12-05T03:03:20.517Z",
   "categories": [
     {
       "id": "soccer-m",
@@ -30,7 +30,7 @@
       "entity": "country",
       "source": "WBSC世界ランキング",
       "sourceUrl": "https://www.wbsc.org/en/rankings/baseball/men",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-04",
       "count": 85
     },
     {
@@ -120,7 +120,7 @@
       "entity": "country",
       "source": "FIH世界ランキング",
       "sourceUrl": "https://www.fih.hockey/outdoor-hockey-rankings",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "count": 104
     },
     {
