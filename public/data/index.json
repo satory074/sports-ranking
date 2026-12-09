@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:16:15.289Z",
+  "generatedAt": "2026-12-09T06:07:05.990Z",
   "categories": [
     {
       "id": "soccer-m",
@@ -9,7 +9,7 @@
       "source": "FIFAランキング",
       "sourceUrl": "https://inside.fifa.com/fifa-world-ranking/men",
       "license": "最新値は Wikipedia (CC BY-SA 4.0) より取得",
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-11-25",
       "count": 211
     },
     {
@@ -20,8 +20,8 @@
       "source": "FIFA女子ランキング",
       "sourceUrl": "https://inside.fifa.com/fifa-world-ranking/women",
       "license": "最新値は Wikipedia (CC BY-SA 4.0) より取得",
-      "updatedAt": "2026-10-20",
-      "count": 198
+      "updatedAt": "2026-12-07",
+      "count": 199
     },
     {
       "id": "baseball-m",
@@ -120,7 +120,7 @@
       "entity": "country",
       "source": "FIH世界ランキング",
       "sourceUrl": "https://www.fih.hockey/outdoor-hockey-rankings",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "count": 104
     },
     {
@@ -131,7 +131,7 @@
       "source": "FIH世界ランキング",
       "sourceUrl": "https://www.fih.hockey/outdoor-hockey-rankings",
       "license": "Wikipedia (CC BY-SA 4.0) より取得",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-29",
       "count": 88
     },
     {
