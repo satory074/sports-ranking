@@ -44,18 +44,13 @@ jobs:
             git push
           fi
 
-  build-deploy:
+  build:
     needs: [update-data]
     # push 時は update-data がスキップされるため always() で拾う
     if: always() && (needs.update-data.result == 'success' || needs.update-data.result == 'skipped')
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -70,5 +65,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+  # デプロイは別ジョブにする。同じジョブでアップロード直後に deploy-pages を呼ぶと、
+  # アーティファクトがまだ API に見えず「No artifacts named "github-pages"」で落ちることがあった
+  # (2026-11-24〜12-10 に 6 回)。ジョブを分けるのは GitHub の Pages 用テンプレートと同じ形。
+  deploy:
+    needs: [build]
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
