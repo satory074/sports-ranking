@@ -9,7 +9,7 @@ GitHub Pages で公開: https://satory074.github.io/sports-ranking/
 
 - **Stack**: Vite + vanilla TypeScript + ECharts(ツリーシェイク・遅延ロード)。フレームワークなし
 - **データ**: リポジトリ内フラットJSON(git scraping パターン)。`public/data/{id}/latest.json`(テーブル用)+ `history.json`(チャート用・1スナップショット=1行で追記差分が小さい)
-- **更新**: `.github/workflows/update-and-deploy.yml` が毎日 JST 6:43 に fetch → 差分があればコミット → build → Pages デプロイ(1本のワークフロー。GITHUB_TOKEN の push は他ワークフローを発火しないため分割禁止)
+- **更新**: `.github/workflows/update-and-deploy.yml` が毎日 JST 6:43 に fetch → 差分があればコミット → build → Pages デプロイ(1本のワークフロー。GITHUB_TOKEN の push は他ワークフローを発火しないため分割禁止。ワークフロー内のジョブは update-data → build → deploy。build と deploy を同じジョブにすると、アップロード直後のアーティファクトが見えず deploy-pages が落ちることがあったので分けている)
 
 ## Commands
 
