@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:00:58.036Z",
+  "generatedAt": "2026-12-28T01:41:03.358Z",
   "categories": [
     {
       "id": "soccer-m",
@@ -120,7 +120,7 @@
       "entity": "country",
       "source": "FIH世界ランキング",
       "sourceUrl": "https://www.fih.hockey/outdoor-hockey-rankings",
-      "updatedAt": "2026-12-27",
+      "updatedAt": "2026-12-28",
       "count": 104
     },
     {
@@ -141,7 +141,7 @@
       "entity": "player",
       "source": "WTAランキング",
       "sourceUrl": "https://www.wtatennis.com/rankings/singles",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-28",
       "count": 100
     }
   ]
